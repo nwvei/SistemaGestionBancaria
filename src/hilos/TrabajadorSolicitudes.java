@@ -5,6 +5,7 @@
 package hilos;
 
 import controlador.ControladorSolicitud;
+import excepciones.DatosInvalidosException;
 import java.sql.SQLException;
 import java.util.concurrent.ConcurrentLinkedQueue;
 import java.util.concurrent.CountDownLatch;

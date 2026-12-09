@@ -4,6 +4,7 @@
  */
 package utilidades;
 
+import excepciones.DatosInvalidosException;
 import java.math.BigDecimal;
 import modelo.Cliente;
 import modelo.Cuenta;

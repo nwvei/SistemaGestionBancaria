@@ -4,6 +4,7 @@
  */
 package modelo;
 
+import excepciones.DatosInvalidosException;
 import java.math.BigDecimal;
 import java.sql.SQLException;
 

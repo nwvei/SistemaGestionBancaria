@@ -4,6 +4,8 @@
  */
 package controlador;
 
+import excepciones.DatosInvalidosException;
+import hilos.ProcesadorSolicitudes;
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.concurrent.ConcurrentLinkedQueue;
@@ -14,7 +16,10 @@ import modelo.EstadoSolicitud;
 import modelo.ListaSolicitudes;
 import modelo.Solicitud;
 import modelo.TipoOperacion;
+import utilidades.FormatoColones;
 import utilidades.Validador;
+import vista.Mensajes;
+import vista.PanelOperaciones;
 
 /**
  *

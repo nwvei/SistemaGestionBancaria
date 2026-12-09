@@ -4,9 +4,11 @@
  */
 package principal;
 
+import controlador.ControladorPrincipal;
 import java.awt.Font;
 import javax.swing.SwingUtilities;
 import javax.swing.UIManager;
+import vista.VentanaPrincipal;
 
 /**
  *

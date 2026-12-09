@@ -5,6 +5,7 @@
 package modelo;
 
 import Conexion.ConexionBD;
+import excepciones.DatosInvalidosException;
 import java.math.BigDecimal;
 import java.sql.CallableStatement;
 import java.sql.Connection;
